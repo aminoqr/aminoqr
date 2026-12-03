@@ -113,9 +113,9 @@
 <line x1="750" y1="72" x2="745" y2="72" stroke="#141824" stroke-width="2"/>
 <line x1="749.81" y1="61.5" x2="748.08" y2="60.5" stroke="#141824" stroke-width="1"/>
 <line x1="757.5" y1="53.81" x2="756.5" y2="52.08" stroke="#141824" stroke-width="1"/>
-<line x1="768" y1="72" x2="773.35" y2="61.26" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
-<line x1="768" y1="72" x2="756.92" y2="57.82" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
-<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="240 768 72" to="600 768 72" dur="60s" repeatCount="indefinite"/></line>
+<line x1="768" y1="72" x2="773.63" y2="61.4" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
+<line x1="768" y1="72" x2="762.38" y2="54.9" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
+<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="348 768 72" to="708 768 72" dur="60s" repeatCount="indefinite"/></line>
 <circle cx="768" cy="72" r="3" fill="#141824"/>
 </g>
 <rect x="600" y="176" width="192" height="8" fill="#6e4a2b"/>
@@ -174,27 +174,13 @@
 <text x="336" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#e6edf3">$ git log --oneline</text>
 <rect x="430" y="119" width="5" height="8" fill="#7ee787"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
 <clipPath id="screen"><rect x="328" y="132" width="208" height="106"/></clipPath>
-<g clip-path="url(#screen)"><g><animateTransform attributeName="transform" type="translate" from="0 0" to="0 -110" dur="18.0s" repeatCount="indefinite"/>
+<g clip-path="url(#screen)"><g><animateTransform attributeName="transform" type="translate" from="0 0" to="0 -33" dur="5.4s" repeatCount="indefinite"/>
 <text x="336" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 23 ms (93.10%) | …</tspan></text>
 <text x="336" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Added README.md file fo…</tspan></text>
-<text x="336" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: buy-and-sell-crypt…</tspan></text>
-<text x="336" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: trapping-rain-wate…</tspan></text>
-<text x="336" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: max-water-containe…</tspan></text>
+<text x="336" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 509 ms (82.93%) |…</tspan></text>
+<text x="336" y="177" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 23 ms (93.10%) | …</tspan></text>
+<text x="336" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Added README.md file fo…</tspan></text>
 <text x="336" y="199" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 509 ms (82.93%) |…</tspan></text>
-<text x="336" y="210" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> fix: point the provider ca…</tspan></text>
-<text x="336" y="221" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> docs: add readme, license,…</tspan></text>
-<text x="336" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> chore: add a batch runner …</tspan></text>
-<text x="336" y="243" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">intern-net:</tspan><tspan fill="#7ee787"> feat: route internships and…</tspan></text>
-<text x="336" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 23 ms (93.10%) | …</tspan></text>
-<text x="336" y="265" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Added README.md file fo…</tspan></text>
-<text x="336" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: buy-and-sell-crypt…</tspan></text>
-<text x="336" y="287" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: trapping-rain-wate…</tspan></text>
-<text x="336" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">neetcode-subm…:</tspan><tspan fill="#7ee787"> Add: max-water-containe…</tspan></text>
-<text x="336" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">leetcode-solu…:</tspan><tspan fill="#7ee787"> Time: 509 ms (82.93%) |…</tspan></text>
-<text x="336" y="320" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> fix: point the provider ca…</tspan></text>
-<text x="336" y="331" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> docs: add readme, license,…</tspan></text>
-<text x="336" y="342" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">agent-smith:</tspan><tspan fill="#7ee787"> chore: add a batch runner …</tspan></text>
-<text x="336" y="353" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8"><tspan fill="#79c0ff">intern-net:</tspan><tspan fill="#7ee787"> feat: route internships and…</tspan></text>
 </g></g>
 <rect x="560" y="240" width="24" height="24" fill="#e9e4d8"/>
 <rect x="564" y="240" width="16" height="4" fill="#5b3b23"/>

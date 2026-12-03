@@ -50,11 +50,11 @@ ABOUT = [
 
 PROJECTS = [
     {
-        "repo": "intern-net",
-        "blurb": "Job Radar: watches Warsaw job boards and company ATS APIs for "
-        "intern roles and pushes new matches to Telegram.",
-        "tag": "4 sources · 0 deps",
-        "short": "a job radar for Warsaw internships",
+        "repo": "pac-man",
+        "blurb": "A playable Pac-Man in Python, built as a pair: four ghost "
+        "personalities, BFS / DFS / A* pathfinding and generated mazes.",
+        "tag": "4 ghost AIs · A*",
+        "short": "a playable Pac-Man with ghost AI",
     },
     {
         "repo": "agent-smith",
@@ -108,8 +108,11 @@ STACK = [
 ]
 STACK_COLORS = {"ai / llm": "#a371f7", "backend / infra": "#58a6ff", "tools": "#f0883e"}
 
+# Repos kept off the profile entirely: not on the monitor, never "building".
+HIDDEN = {"intern-net"}
+
 # Repos that never count as "what I'm building right now".
-NOT_CURRENT = {USER, "leetcode-solutions", "neetcode-submissions"}
+NOT_CURRENT = {USER, "leetcode-solutions", "neetcode-submissions"} | HIDDEN
 
 # ---------------------------------------------------------------------------
 
@@ -412,7 +415,7 @@ def streaks(days: list[dict]) -> tuple[int, int]:
 
 def recent_commits(repos: list[dict], limit: int = 10) -> list[tuple[str, str]]:
     items = []
-    for r in [r for r in repos if r["name"] != USER][:5]:
+    for r in [r for r in repos if r["name"] != USER and r["name"] not in HIDDEN][:5]:
         # three per repo, so one busy repo can't fill the whole screen
         commits = attempt(f"commits {r['name']}",
                           lambda r=r: api(f"/repos/{USER}/{r['name']}/commits", author=USER, per_page=3), [])
