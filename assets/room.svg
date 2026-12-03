@@ -113,9 +113,9 @@
 <line x1="750" y1="72" x2="745" y2="72" stroke="#141824" stroke-width="2"/>
 <line x1="749.81" y1="61.5" x2="748.08" y2="60.5" stroke="#141824" stroke-width="1"/>
 <line x1="757.5" y1="53.81" x2="756.5" y2="52.08" stroke="#141824" stroke-width="1"/>
-<line x1="768" y1="72" x2="771.41" y2="60.49" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
-<line x1="768" y1="72" x2="760.85" y2="88.52" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
-<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="324 768 72" to="684 768 72" dur="60s" repeatCount="indefinite"/></line>
+<line x1="768" y1="72" x2="773.35" y2="61.26" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
+<line x1="768" y1="72" x2="756.92" y2="57.82" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
+<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="240 768 72" to="600 768 72" dur="60s" repeatCount="indefinite"/></line>
 <circle cx="768" cy="72" r="3" fill="#141824"/>
 </g>
 <rect x="600" y="176" width="192" height="8" fill="#6e4a2b"/>
