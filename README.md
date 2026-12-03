@@ -1,103 +1,35 @@
-<h1 align="center">Hi, I'm Amin 👋</h1>
-<h3 align="center">Computer Science Student @ SWPS University | 42 Warsaw | Aspiring Software Engineer</h3>
-
-<p align="center">
-  🎓 CS @ SWPS University &nbsp;|&nbsp; 💻 42 Warsaw (Peer-to-Peer, project-based CS program) <br/>
-  🌱 Focused on C, Python, AI, Graphs, Algorithms & Math <br/>
-  🚀 Open to <b>internship</b> opportunities
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aminoqr/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aminoqr12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/aminoqr">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 🧑‍💻 About Me
-
-- 🎓 Studying **Computer Science** at **SWPS University**, Warsaw
-- 🏫 Also training at **42 Warsaw**, a peer-to-peer, project-based coding school (no lectures, no teachers — just projects, peer code review, and problem solving)
-- 🧠 Interested in **Algorithms, Graph Theory, Applied Math, and Artificial Intelligence**
-- 🛠️ Comfortable working close to the metal in **C** as well as scripting/prototyping in **Python**
-- 🎯 Currently looking for a **software engineering internship**
-- ⚡ Fun fact: I use my commute time to learn — coding content on the way in, and other personal-growth content on the way back
-
----
-
-### 🧰 Skills & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
-
----
-
-### 🌱 Currently Learning
-
-- Advanced **graph algorithms** & data structures
-- **Machine Learning / AI fundamentals**
-- Deepening **Python & C** systems knowledge through 42's core curriculum
-- Polish
-
----
 <!--
-### 📌 Featured Projects
-
-Replace these with your real 42/SWPS repos. Format:
-### [Project Name](https://github.com/YOUR-USERNAME/repo-name)
-One-line description of what it does and why it's interesting.
-**Tech:** C, Makefile, Math
-
-
-#### [Project Name 1](https://github.com/YOUR-USERNAME/repo-name-1)
-Short description — what problem it solves, what you built, and any interesting algorithmic/technical challenge you tackled.
-**Tech:** C · Math
-
-#### [Project Name 2](https://github.com/YOUR-USERNAME/repo-name-2)
-Short description — what problem it solves, what you built, and any interesting algorithmic/technical challenge you tackled.
-**Tech:** Python · AI
-
-#### [Project Name 3](https://github.com/YOUR-USERNAME/repo-name-3)
-Short description.
-**Tech:** Graphs · Algorithms
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aminoqrE&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminoqr&layout=compact&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aminoqr&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aminoqr&theme=flat&no-frame=true&row=1&column=6" />
-</p>
----
+  Pixel Studio profile README.
+  Everything in assets/ is drawn by scripts/generate.py and redrawn every 6 hours by
+  .github/workflows/pixel-studio.yml. Change what the cards say in the config block at
+  the top of generate.py. The project cards between the pixel-studio markers are
+  rewritten by the script, so edit PROJECTS there rather than here.
 -->
-### 📫 Let's Connect
 
-- 💼 LinkedIn: [linkedin.com/in/aminoqr](https://www.linkedin.com/in/aminoqr/)
-- 📧 Email: aminoqr12@gmail.com
-- 📍 Based in Warsaw, Poland — open to internships (remote/hybrid/on-site)
+<img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/room.svg" width="100%" alt="Pixel-art room: a window showing the weather in Warsaw, a desk with a monitor scrolling my latest commits, a bookshelf with one book per language, and a sleeping cat. The sign says AMIN ASYLBYEK.">
 
-<p align="center"><i>Thanks for stopping by! ⭐ this profile if you'd like to see more.</i></p>
+<sub>The window shows the weather in Warsaw, redrawn every 6 hours. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<a href="https://www.linkedin.com/in/aminoqr/">LinkedIn</a> · <a href="mailto:aminoqr12@gmail.com">Email</a> · <a href="https://github.com/aminoqr">GitHub</a>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/about-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/about-dark.svg" width="100%" alt="About Amin Asylbyek: Computer Science student at SWPS University and 42 Warsaw. C close to the metal, Python around small LLMs, and graph algorithms for fun. Open to software engineering internships: remote, hybrid or on-site. Based in Warsaw, Poland."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/stats-dark.svg" width="100%" alt="GitHub stats: commits, pull requests, stars and best contribution streak."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/heading-projects-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/heading-projects-dark.svg" width="100%" alt="Projects"></picture></p>
+
+<!-- pixel-studio:projects:start -->
+<p><a href="https://github.com/aminoqr/intern-net"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-intern-net-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-intern-net-dark.svg" width="50%" alt="intern-net: Job Radar: watches Warsaw job boards and company ATS APIs for intern roles and pushes new matches to Telegram."></picture></a><a href="https://github.com/aminoqr/agent-smith"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-agent-smith-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-agent-smith-dark.svg" width="50%" alt="agent-smith: An LLM agent that writes Python instead of JSON tool calls, run in a process-isolated sandbox built from scratch."></picture></a></p>
+<p><a href="https://github.com/aminoqr/RAG-against-the-machine"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-rag-against-the-machine-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-rag-against-the-machine-dark.svg" width="50%" alt="RAG-against-the-machine: Ask the vLLM codebase questions in plain English. BM25 + Qwen3-0.6B, grounded answers with citations, CPU only."></picture></a><a href="https://github.com/aminoqr/call-me-maybe"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-call-me-maybe-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-call-me-maybe-dark.svg" width="50%" alt="call-me-maybe: Function calling for Qwen3-0.6B. Illegal logits are masked while decoding, so output can&#x27;t leave the JSON schema."></picture></a></p>
+<p><a href="https://github.com/aminoqr/fly-in"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-fly-in-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-fly-in-dark.svg" width="50%" alt="fly-in: Routes a drone fleet through capacity-limited zones with hand-rolled Dijkstra and Yen&#x27;s k-shortest paths."></picture></a><a href="https://github.com/aminoqr/codexion"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-codexion-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/project-codexion-dark.svg" width="50%" alt="codexion: Dining Philosophers in C, reskinned: threads race for shared dongles under FIFO and earliest-deadline-first."></picture></a></p>
+<!-- pixel-studio:projects:end -->
+
+<sub><b>More from the 42 curriculum:</b> <a href="https://github.com/aminoqr/pac-man">pac-man</a> · <a href="https://github.com/aminoqr/inception">inception</a> · <a href="https://github.com/aminoqr/push_swap">push_swap</a> · <a href="https://github.com/aminoqr/42_python_modules">42_python_modules</a> · <a href="https://github.com/aminoqr/net-practice">net-practice</a> · <a href="https://github.com/aminoqr/get_next_line">get_next_line</a> · <a href="https://github.com/aminoqr/ft_printf">ft_printf</a> · <a href="https://github.com/aminoqr/libft_42">libft</a><br><b>Daily practice:</b> <a href="https://github.com/aminoqr/leetcode-solutions">leetcode-solutions</a> · <a href="https://github.com/aminoqr/neetcode-submissions">neetcode-submissions</a></sub>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/stack-dark.svg" width="100%" alt="Stack. Languages: C, Python, Shell. AI and LLM: LLM agents, RAG, constrained decoding, PyTorch, NumPy, Pandas. Backend and infra: FastAPI, httpx, Pydantic, Docker, NGINX, MariaDB. Tools: Git, Linux, Make, pytest, mypy, GitHub Actions, VS Code."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/now-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/now-dark.svg" width="100%" alt="Now: building my most recent project; learning graph algorithms, ML fundamentals and Polish; practising LeetCode and NeetCode; learning on the commute."></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/aminoqr/aminoqr/main/assets/activity-dark.svg" width="100%" alt="Contribution activity for the last 30 weeks with current streak, best streak and this year's total."></picture></p>
+
+<sub>Pixel Studio · drawn by <a href="scripts/generate.py">scripts/generate.py</a> and redrawn every 6 hours by GitHub Actions. Thanks for stopping by!</sub>

@@ -1,0 +1,48 @@
+name: pixel-studio
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate.py
+      - .github/workflows/pixel-studio.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-studio
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow (pixelates the avatar)
+        run: pip install pillow==11.3.0
+
+      - name: Redraw the studio
+        run: python scripts/generate.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore(pixel-studio): redraw"
+            git push
+          fi

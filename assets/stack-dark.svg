@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222" role="img" aria-label="Stack. languages: C, Python, Shell. ai / llm: LLM agents, RAG, constrained decoding, PyTorch, NumPy, Pandas. backend / infra: FastAPI, httpx, Pydantic, Docker, NGINX, MariaDB. tools: Git, Linux, Make, pytest, mypy, GitHub Actions, VS Code">
+<rect x="0.5" y="0.5" width="839" height="221" rx="12" fill="#161b22" stroke="#30363d"/>
+<path d="M38 28h2v2h-2zM40 30h2v2h-2zM42 32h2v2h-2zM44 34h2v2h-2zM42 36h2v2h-2zM40 38h2v2h-2zM38 40h2v2h-2zM62 28h8v2h-8zM60 30h2v2h-2zM60 32h2v2h-2zM62 34h6v2h-6zM68 36h2v2h-2zM68 38h2v2h-2zM60 40h8v2h-8zM72 28h10v2h-10zM76 30h2v2h-2zM76 32h2v2h-2zM76 34h2v2h-2zM76 36h2v2h-2zM76 38h2v2h-2zM76 40h2v2h-2zM86 28h6v2h-6zM84 30h2v2h-2zM92 30h2v2h-2zM84 32h2v2h-2zM92 32h2v2h-2zM84 34h10v2h-10zM84 36h2v2h-2zM92 36h2v2h-2zM84 38h2v2h-2zM92 38h2v2h-2zM84 40h2v2h-2zM92 40h2v2h-2zM98 28h6v2h-6zM96 30h2v2h-2zM104 30h2v2h-2zM96 32h2v2h-2zM96 34h2v2h-2zM96 36h2v2h-2zM96 38h2v2h-2zM104 38h2v2h-2zM98 40h6v2h-6zM108 28h2v2h-2zM116 28h2v2h-2zM108 30h2v2h-2zM114 30h2v2h-2zM108 32h2v2h-2zM112 32h2v2h-2zM108 34h4v2h-4zM108 36h2v2h-2zM112 36h2v2h-2zM108 38h2v2h-2zM114 38h2v2h-2zM108 40h2v2h-2zM116 40h2v2h-2z" fill="#3fb950"/>
+<text x="36" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b949e" letter-spacing="1">LANGUAGES</text>
+<rect x="176" y="64" width="43.2" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="186" y="72" width="8" height="8" rx="2" fill="#9da5b0"/>
+<text x="202" y="80.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">C</text>
+<rect x="227.2" y="64" width="79.2" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="237.2" y="72" width="8" height="8" rx="2" fill="#3572A5"/>
+<text x="253.2" y="80.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Python</text>
+<rect x="314.4" y="64" width="72" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="324.4" y="72" width="8" height="8" rx="2" fill="#89e051"/>
+<text x="340.4" y="80.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Shell</text>
+<text x="36" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b949e" letter-spacing="1">AI / LLM</text>
+<rect x="176" y="100" width="108" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="186" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="202" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">LLM agents</text>
+<rect x="292" y="100" width="57.6" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="302" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="318" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">RAG</text>
+<rect x="357.6" y="100" width="180" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="367.6" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="383.6" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">constrained decoding</text>
+<rect x="545.6" y="100" width="86.4" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="555.6" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="571.6" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">PyTorch</text>
+<rect x="640" y="100" width="72" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="650" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="666" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">NumPy</text>
+<rect x="720" y="100" width="79.2" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="730" y="108" width="8" height="8" rx="2" fill="#a371f7"/>
+<text x="746" y="116.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Pandas</text>
+<text x="36" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b949e" letter-spacing="1">BACKEND / INFRA</text>
+<rect x="176" y="136" width="86.4" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="186" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="202" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">FastAPI</text>
+<rect x="270.4" y="136" width="72" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="280.4" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="296.4" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">httpx</text>
+<rect x="350.4" y="136" width="93.6" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="360.4" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="376.4" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Pydantic</text>
+<rect x="452" y="136" width="79.2" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="462" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="478" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Docker</text>
+<rect x="539.2" y="136" width="72" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="549.2" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="565.2" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">NGINX</text>
+<rect x="619.2" y="136" width="86.4" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="629.2" y="144" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="645.2" y="152.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">MariaDB</text>
+<text x="36" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b949e" letter-spacing="1">TOOLS</text>
+<rect x="176" y="172" width="57.6" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="186" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="202" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Git</text>
+<rect x="241.6" y="172" width="72" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="251.6" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="267.6" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Linux</text>
+<rect x="321.6" y="172" width="64.8" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="331.6" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="347.6" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Make</text>
+<rect x="394.4" y="172" width="79.2" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="404.4" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="420.4" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">pytest</text>
+<rect x="481.6" y="172" width="64.8" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="491.6" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="507.6" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">mypy</text>
+<rect x="554.4" y="172" width="136.8" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="564.4" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="580.4" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">GitHub Actions</text>
+<rect x="699.2" y="172" width="86.4" height="24" rx="6" fill="#21262d" stroke="#30363d"/>
+<rect x="709.2" y="180" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="725.2" y="188.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">VS Code</text>
+</svg>
