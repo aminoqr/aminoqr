@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Pixel-art room. A sign reads AMIN ASYLBYEK. The window shows mainly clear in Warsaw; the monitor scrolls recent commits; the shelf has a book for each language; a cat sleeps on the floor.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-label="Pixel-art room. A sign reads AMIN ASYLBYEK. The window shows clear sky in Warsaw; the monitor scrolls recent commits; the shelf has a book for each language; a cat sleeps on the floor.">
 <defs><clipPath id="frame"><rect width="840" height="440" rx="14"/></clipPath></defs>
 <g clip-path="url(#frame)" shape-rendering="crispEdges">
 <rect x="0" y="0" width="840" height="344" fill="#232a3d"/>
@@ -97,9 +97,9 @@
 <line x1="750" y1="72" x2="745" y2="72" stroke="#141824" stroke-width="2"/>
 <line x1="749.81" y1="61.5" x2="748.08" y2="60.5" stroke="#141824" stroke-width="1"/>
 <line x1="757.5" y1="53.81" x2="756.5" y2="52.08" stroke="#141824" stroke-width="1"/>
-<line x1="768" y1="72" x2="779.78" y2="74.29" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
-<line x1="768" y1="72" x2="780.97" y2="84.48" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
-<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="114 768 72" to="474 768 72" dur="60s" repeatCount="indefinite"/></line>
+<line x1="768" y1="72" x2="780" y2="72.21" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
+<line x1="768" y1="72" x2="772.26" y2="54.51" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
+<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="102 768 72" to="462 768 72" dur="60s" repeatCount="indefinite"/></line>
 <circle cx="768" cy="72" r="3" fill="#141824"/>
 </g>
 <rect x="600" y="176" width="192" height="8" fill="#6e4a2b"/>
