@@ -58,34 +58,14 @@
 <rect x="48" y="40" width="192" height="168" fill="#11151f"/>
 <clipPath id="glass"><rect x="56" y="48" width="176" height="152"/></clipPath>
 <g clip-path="url(#glass)">
-<rect x="56" y="48" width="176" height="152" fill="#1b2337"/>
-<rect x="196" y="100" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="4.5s" begin="1.8s" repeatCount="indefinite"/></rect>
-<rect x="104" y="100" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="3.8s" begin="1.6s" repeatCount="indefinite"/></rect>
-<rect x="200" y="152" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="3.0s" begin="2.0s" repeatCount="indefinite"/></rect>
-<rect x="100" y="76" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" begin="2.7s" repeatCount="indefinite"/></rect>
-<rect x="116" y="164" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" begin="0.7s" repeatCount="indefinite"/></rect>
-<rect x="136" y="116" width="4" height="4" fill="#f4f1e6"><animate attributeName="opacity" values="1;.2;1" dur="3.3s" begin="0.7s" repeatCount="indefinite"/></rect>
-<rect x="184" y="56" width="12" height="4" fill="#f1e9d2"/>
-<rect x="180" y="60" width="20" height="4" fill="#f1e9d2"/>
-<rect x="176" y="64" width="28" height="4" fill="#f1e9d2"/>
-<rect x="176" y="68" width="28" height="4" fill="#f1e9d2"/>
-<rect x="176" y="72" width="28" height="4" fill="#f1e9d2"/>
-<rect x="180" y="76" width="20" height="4" fill="#f1e9d2"/>
-<rect x="184" y="80" width="12" height="4" fill="#f1e9d2"/>
-<rect x="192" y="52" width="12" height="4" fill="#1b2337"/>
-<rect x="188" y="56" width="20" height="4" fill="#1b2337"/>
-<rect x="184" y="60" width="28" height="4" fill="#1b2337"/>
-<rect x="184" y="64" width="28" height="4" fill="#1b2337"/>
-<rect x="184" y="68" width="28" height="4" fill="#1b2337"/>
-<rect x="188" y="72" width="20" height="4" fill="#1b2337"/>
-<rect x="192" y="76" width="12" height="4" fill="#1b2337"/>
+<rect x="56" y="48" width="176" height="152" fill="#9fb4c9"/>
 <g><animateTransform attributeName="transform" type="translate" values="-20 0;20 0;-20 0" dur="30s" repeatCount="indefinite"/>
-<rect x="68" y="56" width="20" height="8" fill="#3a4358"/>
-<rect x="60" y="64" width="40" height="8" fill="#3a4358"/>
-<rect x="56" y="72" width="52" height="8" fill="#3a4358"/>
-<rect x="164" y="76" width="20" height="8" fill="#3a4358"/>
-<rect x="156" y="84" width="40" height="8" fill="#3a4358"/>
-<rect x="152" y="92" width="52" height="8" fill="#3a4358"/>
+<rect x="68" y="56" width="20" height="8" fill="#eef2f7"/>
+<rect x="60" y="64" width="40" height="8" fill="#eef2f7"/>
+<rect x="56" y="72" width="52" height="8" fill="#eef2f7"/>
+<rect x="164" y="76" width="20" height="8" fill="#eef2f7"/>
+<rect x="156" y="84" width="40" height="8" fill="#eef2f7"/>
+<rect x="152" y="92" width="52" height="8" fill="#eef2f7"/>
 </g>
 </g>
 <rect x="140" y="48" width="8" height="152" fill="#11151f"/>
@@ -113,9 +93,9 @@
 <line x1="750" y1="72" x2="745" y2="72" stroke="#141824" stroke-width="2"/>
 <line x1="749.81" y1="61.5" x2="748.08" y2="60.5" stroke="#141824" stroke-width="1"/>
 <line x1="757.5" y1="53.81" x2="756.5" y2="52.08" stroke="#141824" stroke-width="1"/>
-<line x1="768" y1="72" x2="760.61" y2="81.46" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
-<line x1="768" y1="72" x2="785.7" y2="75.25" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
-<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="264 768 72" to="624 768 72" dur="60s" repeatCount="indefinite"/></line>
+<line x1="768" y1="72" x2="779.99" y2="72.42" stroke="#141824" stroke-width="4" stroke-linecap="square"/>
+<line x1="768" y1="72" x2="776.7" y2="56.24" stroke="#141824" stroke-width="3" stroke-linecap="square"/>
+<line x1="768" y1="76" x2="768" y2="52" stroke="#d1495b" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="294 768 72" to="654 768 72" dur="60s" repeatCount="indefinite"/></line>
 <circle cx="768" cy="72" r="3" fill="#141824"/>
 </g>
 <rect x="600" y="176" width="192" height="8" fill="#6e4a2b"/>
